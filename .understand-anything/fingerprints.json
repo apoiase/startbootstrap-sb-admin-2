@@ -1,0 +1,257 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "98bdf8395f03f37859dad5ebd0336bd7948cbf1f",
+  "generatedAt": "2026-07-18T19:06:02.678Z",
+  "files": {
+    "js/sb-admin-2.js": {
+      "filePath": "js/sb-admin-2.js",
+      "contentHash": "131d9f60eda61a8dd9b9338a38882d2e9fd8db602b2ff1b71edab7dacd419c97",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 42,
+      "hasStructuralAnalysis": true
+    },
+    "gulpfile.js": {
+      "filePath": "gulpfile.js",
+      "contentHash": "3e62af74225706b68d985270b2f3ddbf1b6c3c18bb47481f71c08e6d3c674a61",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 124,
+      "hasStructuralAnalysis": true
+    },
+    "less/sb-admin-2.less": {
+      "filePath": "less/sb-admin-2.less",
+      "contentHash": "1c1ecab9dd0ff69269742762b4c7323e025d6feb308b4a7793e33ebc582034a3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 549,
+      "hasStructuralAnalysis": false
+    },
+    "less/variables.less": {
+      "filePath": "less/variables.less",
+      "contentHash": "6a967a632346417751bfc68d4322c7d6d3dd73eb79a26baf6a2c5425a6d7d71a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 15,
+      "hasStructuralAnalysis": false
+    },
+    "less/mixins.less": {
+      "filePath": "less/mixins.less",
+      "contentHash": "bd8b08b7f363dc6a1b79e83114bb237d9b8606558a11ecf20f3cb57c783a1de8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "data/flot-data.js": {
+      "filePath": "data/flot-data.js",
+      "contentHash": "4eb987f3115c8eac830619320bde0cef4d7e131862b8804e0e82a3e88ac83f23",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1243,
+      "hasStructuralAnalysis": true
+    },
+    "data/morris-data.js": {
+      "filePath": "data/morris-data.js",
+      "contentHash": "e47cfc894e08fdd86d1f8e3c95f5da9286b1b66068cdb6bc1e73758ee6997114",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 118,
+      "hasStructuralAnalysis": true
+    },
+    "index.html": {
+      "filePath": "index.html",
+      "contentHash": "26fd95c0d073a9527d6091f2281aa022ff97e109932b55e7fe9c2391cf6a4602",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "pages/index.html": {
+      "filePath": "pages/index.html",
+      "contentHash": "d37df427c8050b28e3afb9cb69bdec6cf6ac00dd47d7aec6b26986bf01461191",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 938,
+      "hasStructuralAnalysis": false
+    },
+    "pages/login.html": {
+      "filePath": "pages/login.html",
+      "contentHash": "86820a1fdeddcd137d935594f6ca20f8b7c95dff13fd61ed3b72e2456807f181",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 83,
+      "hasStructuralAnalysis": false
+    },
+    "pages/blank.html": {
+      "filePath": "pages/blank.html",
+      "contentHash": "d1a26ec3a458418e5358f3ba252a396ddc65a6172d994de619b649cf107ad172",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 403,
+      "hasStructuralAnalysis": false
+    },
+    "pages/buttons.html": {
+      "filePath": "pages/buttons.html",
+      "contentHash": "80d21f68b87aa7736be98d579f878a2e8c025f2dcdbfab16afaa5da47bc848ef",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 602,
+      "hasStructuralAnalysis": false
+    },
+    "pages/flot.html": {
+      "filePath": "pages/flot.html",
+      "contentHash": "11540dfb1950a97d7cc0f2421a401379cf0d8d33cdc305ccf0f0a555d44d6b98",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 509,
+      "hasStructuralAnalysis": false
+    },
+    "pages/forms.html": {
+      "filePath": "pages/forms.html",
+      "contentHash": "8d840d39865f5574c2e3d02065755697a6884ec06fd176fa032607cc97dbb0e0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 592,
+      "hasStructuralAnalysis": false
+    },
+    "pages/grid.html": {
+      "filePath": "pages/grid.html",
+      "contentHash": "66f0ebd6c93b5f732f0eb77842976f9a64652a7f5eac9842796780efd08c3e28",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 694,
+      "hasStructuralAnalysis": false
+    },
+    "pages/icons.html": {
+      "filePath": "pages/icons.html",
+      "contentHash": "16373838c216b70cf197f955f2fe85f18e092b22817ff16ce137fa9d7edfc7de",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1977,
+      "hasStructuralAnalysis": false
+    },
+    "pages/morris.html": {
+      "filePath": "pages/morris.html",
+      "contentHash": "a8a2d289bee269555697e9c01f8d694472b270f9984efd4a68d438a41023ab66",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 481,
+      "hasStructuralAnalysis": false
+    },
+    "pages/notifications.html": {
+      "filePath": "pages/notifications.html",
+      "contentHash": "29da0037d8ab5e79071b6480fd538675dc6ea526d843ff7de346e2d48f22f2fe",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 545,
+      "hasStructuralAnalysis": false
+    },
+    "pages/panels-wells.html": {
+      "filePath": "pages/panels-wells.html",
+      "contentHash": "6fa69cbe0db94043aba0b966f4624d85a3c91322579ae226cd381b819b6422f2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 715,
+      "hasStructuralAnalysis": false
+    },
+    "pages/tables.html": {
+      "filePath": "pages/tables.html",
+      "contentHash": "5370a41f5346d116dd51dfd026d2ff2175515a8bc12a11139c6848c667fadee8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1145,
+      "hasStructuralAnalysis": false
+    },
+    "pages/typography.html": {
+      "filePath": "pages/typography.html",
+      "contentHash": "66ec08dec92dc17048ed3cc0a3f7fbdfc7ad9703c86fcdb9ec2e6dae5204ffa7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 623,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "aa8bd966e6774c60777570c791a83105c4f001ed0689e089c78ce7356a027d41",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 37,
+      "hasStructuralAnalysis": true
+    },
+    "LICENSE": {
+      "filePath": "LICENSE",
+      "contentHash": "482cd8d48a0544e62bc70bb6d6e2ca1dadca5990b4783a51e91a4938920346d3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 21,
+      "hasStructuralAnalysis": false
+    },
+    "package.json": {
+      "filePath": "package.json",
+      "contentHash": "6503151c8e94fe0e7a0b789ada704ddf2ad4f3263cdd739c45240e1b166edffa",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": true
+    },
+    "bower.json": {
+      "filePath": "bower.json",
+      "contentHash": "5e272c3a8efad06abdeffaaad99d27e3d3616af394564a81227da1de4d4269cf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

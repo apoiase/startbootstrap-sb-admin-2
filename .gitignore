@@ -1,2 +1,9 @@
 node_modules
 bower_components
+
+# NA-598 big-picture
+.claude/settings.local.json
+graphify-out/cache/
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+.understand-anything/intermediate/
