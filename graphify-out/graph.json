@@ -1,0 +1,1461 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "showcase_pages_group",
+        "label": "Bootstrap component showcase pages",
+        "nodes": [
+          "pages_tables_datatables_page",
+          "pages_icons_fontawesome_page",
+          "pages_forms_forms_page",
+          "pages_buttons_buttons_page",
+          "pages_grid_grid_page",
+          "pages_notifications_notifications_page",
+          "pages_panels_wells_panels_page",
+          "pages_typography_typography_page",
+          "pages_blank_blank_page"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.85,
+        "source_file": "pages/"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "bower.json",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "bower",
+      "community": 1,
+      "norm_label": "bower.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "bower_name",
+      "community": 1,
+      "norm_label": "name"
+    },
+    {
+      "label": "homepage",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "bower_homepage",
+      "community": 1,
+      "norm_label": "homepage"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "bower_version",
+      "community": 1,
+      "norm_label": "version"
+    },
+    {
+      "label": "authors",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "bower_authors",
+      "community": 1,
+      "norm_label": "authors"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "bower_description",
+      "community": 1,
+      "norm_label": "description"
+    },
+    {
+      "label": "keywords",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "bower_keywords",
+      "community": 1,
+      "norm_label": "keywords"
+    },
+    {
+      "label": "license",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "bower_license",
+      "community": 1,
+      "norm_label": "license"
+    },
+    {
+      "label": "ignore",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "bower_ignore",
+      "community": 1,
+      "norm_label": "ignore"
+    },
+    {
+      "label": "main",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "bower_main",
+      "community": 1,
+      "norm_label": "main"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "bower_dependencies",
+      "community": 2,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "bootstrap",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "bower_dependencies_bootstrap",
+      "community": 2,
+      "norm_label": "bootstrap"
+    },
+    {
+      "label": "datatables",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "bower_dependencies_datatables",
+      "community": 2,
+      "norm_label": "datatables"
+    },
+    {
+      "label": "datatables-plugins",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "bower_dependencies_datatables_plugins",
+      "community": 2,
+      "norm_label": "datatables-plugins"
+    },
+    {
+      "label": "flot",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "bower_dependencies_flot",
+      "community": 2,
+      "norm_label": "flot"
+    },
+    {
+      "label": "font-awesome",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "bower_dependencies_font_awesome",
+      "community": 2,
+      "norm_label": "font-awesome"
+    },
+    {
+      "label": "holderjs",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "bower_dependencies_holderjs",
+      "community": 2,
+      "norm_label": "holderjs"
+    },
+    {
+      "label": "metisMenu",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "bower_dependencies_metismenu",
+      "community": 2,
+      "norm_label": "metismenu"
+    },
+    {
+      "label": "morrisjs",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "bower_dependencies_morrisjs",
+      "community": 2,
+      "norm_label": "morrisjs"
+    },
+    {
+      "label": "datatables-responsive",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "bower_dependencies_datatables_responsive",
+      "community": 2,
+      "norm_label": "datatables-responsive"
+    },
+    {
+      "label": "bootstrap-social",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "bower_dependencies_bootstrap_social",
+      "community": 2,
+      "norm_label": "bootstrap-social"
+    },
+    {
+      "label": "flot.tooltip",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "bower_dependencies_flot_tooltip",
+      "community": 2,
+      "norm_label": "flot.tooltip"
+    },
+    {
+      "label": "resolutions",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "bower_resolutions",
+      "community": 1,
+      "norm_label": "resolutions"
+    },
+    {
+      "label": "font-awesome",
+      "file_type": "code",
+      "source_file": "bower.json",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "bower_resolutions_font_awesome",
+      "community": 1,
+      "norm_label": "font-awesome"
+    },
+    {
+      "label": "flot-data.js",
+      "file_type": "code",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "data_flot_data",
+      "community": 4,
+      "norm_label": "flot-data.js"
+    },
+    {
+      "label": "plot()",
+      "file_type": "code",
+      "source_file": "data/flot-data.js",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "data_flot_data_plot",
+      "community": 4,
+      "norm_label": "plot()"
+    },
+    {
+      "label": "euroFormatter()",
+      "file_type": "code",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1052",
+      "_origin": "ast",
+      "id": "data_flot_data_euroformatter",
+      "community": 4,
+      "norm_label": "euroformatter()"
+    },
+    {
+      "label": "doPlot()",
+      "file_type": "code",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1056",
+      "_origin": "ast",
+      "id": "data_flot_data_doplot",
+      "community": 4,
+      "norm_label": "doplot()"
+    },
+    {
+      "label": "getRandomData()",
+      "file_type": "code",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1117",
+      "_origin": "ast",
+      "id": "data_flot_data_getrandomdata",
+      "community": 4,
+      "norm_label": "getrandomdata()"
+    },
+    {
+      "label": "morris-data.js",
+      "file_type": "code",
+      "source_file": "data/morris-data.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "data_morris_data",
+      "community": 7,
+      "norm_label": "morris-data.js"
+    },
+    {
+      "label": "gulpfile.js",
+      "file_type": "code",
+      "source_file": "gulpfile.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "gulpfile",
+      "community": 0,
+      "norm_label": "gulpfile.js"
+    },
+    {
+      "label": "sb-admin-2.js",
+      "file_type": "code",
+      "source_file": "js/sb-admin-2.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "js_sb_admin_2",
+      "community": 5,
+      "norm_label": "sb-admin-2.js"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "package",
+      "community": 0,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "package_name",
+      "community": 0,
+      "norm_label": "name"
+    },
+    {
+      "label": "title",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "package_title",
+      "community": 0,
+      "norm_label": "title"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "package_version",
+      "community": 0,
+      "norm_label": "version"
+    },
+    {
+      "label": "homepage",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "package_homepage",
+      "community": 0,
+      "norm_label": "homepage"
+    },
+    {
+      "label": "author",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "package_author",
+      "community": 0,
+      "norm_label": "author"
+    },
+    {
+      "label": "main",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "package_main",
+      "community": 0,
+      "norm_label": "main"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "package_scripts",
+      "community": 6,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "start",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "package_scripts_start",
+      "community": 6,
+      "norm_label": "start"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "package_scripts_build",
+      "community": 6,
+      "norm_label": "build"
+    },
+    {
+      "label": "gulp",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "package_scripts_gulp",
+      "community": 6,
+      "norm_label": "gulp"
+    },
+    {
+      "label": "http-server",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "package_scripts_http_server",
+      "community": 6,
+      "norm_label": "http-server"
+    },
+    {
+      "label": "license",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "package_license",
+      "community": 0,
+      "norm_label": "license"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "package_license_type",
+      "community": 0,
+      "norm_label": "type"
+    },
+    {
+      "label": "url",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "package_license_url",
+      "community": 0,
+      "norm_label": "url"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "package_devdependencies",
+      "community": 3,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "browser-sync",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "package_devdependencies_browser_sync",
+      "community": 3,
+      "norm_label": "browser-sync"
+    },
+    {
+      "label": "gulp",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "package_devdependencies_gulp",
+      "community": 3,
+      "norm_label": "gulp"
+    },
+    {
+      "label": "gulp-clean-css",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "package_devdependencies_gulp_clean_css",
+      "community": 3,
+      "norm_label": "gulp-clean-css"
+    },
+    {
+      "label": "gulp-header",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "package_devdependencies_gulp_header",
+      "community": 3,
+      "norm_label": "gulp-header"
+    },
+    {
+      "label": "gulp-less",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "package_devdependencies_gulp_less",
+      "community": 3,
+      "norm_label": "gulp-less"
+    },
+    {
+      "label": "gulp-rename",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "package_devdependencies_gulp_rename",
+      "community": 3,
+      "norm_label": "gulp-rename"
+    },
+    {
+      "label": "gulp-uglify",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "package_devdependencies_gulp_uglify",
+      "community": 3,
+      "norm_label": "gulp-uglify"
+    },
+    {
+      "label": "http-server",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "package_devdependencies_http_server",
+      "community": 3,
+      "norm_label": "http-server"
+    },
+    {
+      "label": "repository",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "package_repository",
+      "community": 0,
+      "norm_label": "repository"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "package_repository_type",
+      "community": 0,
+      "norm_label": "type"
+    },
+    {
+      "label": "url",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "package_repository_url",
+      "community": 0,
+      "norm_label": "url"
+    },
+    {
+      "label": "SB Admin 2 (Start Bootstrap template)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_startbootstrap_project",
+      "community": 5,
+      "norm_label": "sb admin 2 (start bootstrap template)"
+    },
+    {
+      "label": "Root redirect page",
+      "file_type": "document",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_redirect_page",
+      "community": 5,
+      "norm_label": "root redirect page"
+    },
+    {
+      "label": "Dashboard home page",
+      "file_type": "document",
+      "source_file": "pages/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_index_dashboard_page",
+      "community": 5,
+      "norm_label": "dashboard home page"
+    },
+    {
+      "label": "Login / forgot-password page",
+      "file_type": "document",
+      "source_file": "pages/login.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_login_login_page",
+      "community": 5,
+      "norm_label": "login / forgot-password page"
+    },
+    {
+      "label": "Flot charts showcase page",
+      "file_type": "document",
+      "source_file": "pages/flot.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_flot_flot_charts_page",
+      "community": 4,
+      "norm_label": "flot charts showcase page"
+    },
+    {
+      "label": "Morris.js charts showcase page",
+      "file_type": "document",
+      "source_file": "pages/morris.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_morris_morris_charts_page",
+      "community": 7,
+      "norm_label": "morris.js charts showcase page"
+    },
+    {
+      "label": "DataTables showcase page",
+      "file_type": "document",
+      "source_file": "pages/tables.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_tables_datatables_page",
+      "community": 15,
+      "norm_label": "datatables showcase page"
+    },
+    {
+      "label": "Font Awesome icons showcase page",
+      "file_type": "document",
+      "source_file": "pages/icons.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_icons_fontawesome_page",
+      "community": 12,
+      "norm_label": "font awesome icons showcase page"
+    },
+    {
+      "label": "Forms showcase page",
+      "file_type": "document",
+      "source_file": "pages/forms.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_forms_forms_page",
+      "community": 10,
+      "norm_label": "forms showcase page"
+    },
+    {
+      "label": "Buttons showcase page",
+      "file_type": "document",
+      "source_file": "pages/buttons.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_buttons_buttons_page",
+      "community": 9,
+      "norm_label": "buttons showcase page"
+    },
+    {
+      "label": "Grid system showcase page",
+      "file_type": "document",
+      "source_file": "pages/grid.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_grid_grid_page",
+      "community": 11,
+      "norm_label": "grid system showcase page"
+    },
+    {
+      "label": "Notifications (alerts/badges) showcase page",
+      "file_type": "document",
+      "source_file": "pages/notifications.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_notifications_notifications_page",
+      "community": 13,
+      "norm_label": "notifications (alerts/badges) showcase page"
+    },
+    {
+      "label": "Panels and wells showcase page",
+      "file_type": "document",
+      "source_file": "pages/panels-wells.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_panels_wells_panels_page",
+      "community": 14,
+      "norm_label": "panels and wells showcase page"
+    },
+    {
+      "label": "Typography showcase page",
+      "file_type": "document",
+      "source_file": "pages/typography.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_typography_typography_page",
+      "community": 16,
+      "norm_label": "typography showcase page"
+    },
+    {
+      "label": "Blank starter page",
+      "file_type": "document",
+      "source_file": "pages/blank.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "pages_blank_blank_page",
+      "community": 8,
+      "norm_label": "blank starter page"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_authors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_description",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_homepage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_ignore",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_keywords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_license",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_resolutions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "bower",
+      "target": "bower_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_bootstrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_bootstrap_social",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_datatables",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_datatables_plugins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_datatables_responsive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_flot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_flot_tooltip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_font_awesome",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_holderjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_metismenu",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "bower_dependencies",
+      "target": "bower_dependencies_morrisjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "bower.json",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "bower_resolutions",
+      "target": "bower_resolutions_font_awesome",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1056",
+      "weight": 1.0,
+      "source": "data_flot_data",
+      "target": "data_flot_data_doplot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1052",
+      "weight": 1.0,
+      "source": "data_flot_data",
+      "target": "data_flot_data_euroformatter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1117",
+      "weight": 1.0,
+      "source": "data_flot_data",
+      "target": "data_flot_data_getrandomdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "data/flot-data.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "data_flot_data",
+      "target": "data_flot_data_plot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "pages/flot.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "pages_flot_flot_charts_page",
+      "target": "data_flot_data"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1057",
+      "weight": 1.0,
+      "source": "data_flot_data_doplot",
+      "target": "data_flot_data_plot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "collection",
+      "confidence": "INFERRED",
+      "source_file": "data/flot-data.js",
+      "source_location": "L1074",
+      "weight": 1.0,
+      "source": "data_flot_data_doplot",
+      "target": "data_flot_data_euroformatter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "pages/morris.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "pages_morris_morris_charts_page",
+      "target": "data_morris_data"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "gulpfile.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gulpfile",
+      "target": "package",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "pages/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "pages_index_dashboard_page",
+      "target": "js_sb_admin_2"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "pages/login.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "pages_login_login_page",
+      "target": "js_sb_admin_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_author",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_homepage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_license",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_title",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_gulp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_http_server",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "package_license",
+      "target": "package_license_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "package_license",
+      "target": "package_license_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_browser_sync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_gulp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_gulp_clean_css",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_gulp_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_gulp_less",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_gulp_rename",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_gulp_uglify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_http_server",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "package_repository",
+      "target": "package_repository_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "package_repository",
+      "target": "package_repository_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_startbootstrap_project",
+      "target": "pages_index_dashboard_page"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_redirect_page",
+      "target": "pages_index_dashboard_page"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "showcase_pages_group",
+      "label": "Bootstrap component showcase pages",
+      "nodes": [
+        "pages_tables_datatables_page",
+        "pages_icons_fontawesome_page",
+        "pages_forms_forms_page",
+        "pages_buttons_buttons_page",
+        "pages_grid_grid_page",
+        "pages_notifications_notifications_page",
+        "pages_panels_wells_panels_page",
+        "pages_typography_typography_page",
+        "pages_blank_blank_page"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "pages/"
+    }
+  ],
+  "built_at_commit": "98bdf8395f03f37859dad5ebd0336bd7948cbf1f"
+}

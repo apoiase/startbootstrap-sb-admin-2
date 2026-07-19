@@ -1,0 +1,107 @@
+{
+  "bower.json": {
+    "mtime": 1784325258.0,
+    "ast_hash": "987cc9be0dd3b50b5af137df78933964",
+    "semantic_hash": "987cc9be0dd3b50b5af137df78933964"
+  },
+  "data/flot-data.js": {
+    "mtime": 1784325258.0,
+    "ast_hash": "af59bd75d28a4851d8f251d3d2f6ddbb",
+    "semantic_hash": "af59bd75d28a4851d8f251d3d2f6ddbb"
+  },
+  "data/morris-data.js": {
+    "mtime": 1784325258.0,
+    "ast_hash": "8b8aa49ae4db6905f614d0d7b0b60adb",
+    "semantic_hash": "8b8aa49ae4db6905f614d0d7b0b60adb"
+  },
+  "gulpfile.js": {
+    "mtime": 1784325258.0,
+    "ast_hash": "d1177c3cc0636c265a50173f95fcb43c",
+    "semantic_hash": "d1177c3cc0636c265a50173f95fcb43c"
+  },
+  "js/sb-admin-2.js": {
+    "mtime": 1784325258.0,
+    "ast_hash": "a7d47b47f2f34ac2ebb0c7ce8f1e89cb",
+    "semantic_hash": "a7d47b47f2f34ac2ebb0c7ce8f1e89cb"
+  },
+  "package.json": {
+    "mtime": 1784325258.0,
+    "ast_hash": "c4bcca46b1815c9c9c1934a744494748",
+    "semantic_hash": "c4bcca46b1815c9c9c1934a744494748"
+  },
+  "README.md": {
+    "mtime": 1784325258.0,
+    "ast_hash": "43495cbd4e800389791b9bfe5bbf89c5",
+    "semantic_hash": "43495cbd4e800389791b9bfe5bbf89c5"
+  },
+  "index.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "79ca1291412da45a7c6bf85447244da2",
+    "semantic_hash": "79ca1291412da45a7c6bf85447244da2"
+  },
+  "pages/blank.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "0cbe24a93999ce72cf9f13c26d6d52ce",
+    "semantic_hash": "0cbe24a93999ce72cf9f13c26d6d52ce"
+  },
+  "pages/buttons.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "2927d1a2b758a48d5bb25c9f446c6070",
+    "semantic_hash": "2927d1a2b758a48d5bb25c9f446c6070"
+  },
+  "pages/flot.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "cc6f45e32f74f843fd1186afb57bfe0e",
+    "semantic_hash": "cc6f45e32f74f843fd1186afb57bfe0e"
+  },
+  "pages/forms.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "e33526bb47c58160360a1ced744e7e9f",
+    "semantic_hash": "e33526bb47c58160360a1ced744e7e9f"
+  },
+  "pages/grid.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "80394cbfea84219a96eb602094669419",
+    "semantic_hash": "80394cbfea84219a96eb602094669419"
+  },
+  "pages/icons.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "441771c5a127f2ee02c01d11e399b6bf",
+    "semantic_hash": "441771c5a127f2ee02c01d11e399b6bf"
+  },
+  "pages/index.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "630ed764e25dc258c59b548c54180a16",
+    "semantic_hash": "630ed764e25dc258c59b548c54180a16"
+  },
+  "pages/login.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "baf2ea8b483a86f14f6dd9958ef92744",
+    "semantic_hash": "baf2ea8b483a86f14f6dd9958ef92744"
+  },
+  "pages/morris.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "d4d6c34da9a5f6333a14b94bd74b9b2d",
+    "semantic_hash": "d4d6c34da9a5f6333a14b94bd74b9b2d"
+  },
+  "pages/notifications.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "ebb24cb1b7a45e7d6822c41824a56229",
+    "semantic_hash": "ebb24cb1b7a45e7d6822c41824a56229"
+  },
+  "pages/panels-wells.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "565ea3da8e2240c2c814e4740e45d089",
+    "semantic_hash": "565ea3da8e2240c2c814e4740e45d089"
+  },
+  "pages/tables.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "30a1efd79243c779fb5e6075d49e3770",
+    "semantic_hash": "30a1efd79243c779fb5e6075d49e3770"
+  },
+  "pages/typography.html": {
+    "mtime": 1784325258.0,
+    "ast_hash": "8e28b16480463e04833550a6db7d09b4",
+    "semantic_hash": "8e28b16480463e04833550a6db7d09b4"
+  }
+}

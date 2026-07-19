@@ -1,0 +1,260 @@
+{
+ "version": "1.0.0",
+ "project": {
+  "name": "startbootstrap-sb-admin-2",
+  "languages": [
+   "javascript",
+   "less",
+   "html",
+   "json"
+  ],
+  "frameworks": [
+   "Bootstrap 3.3.7",
+   "jQuery",
+   "Gulp",
+   "Bower"
+  ],
+  "description": "Fork estático do template Bootstrap admin 'SB Admin 2' (Start Bootstrap / Blackrock Digital, MIT). Não é uma aplicação da Apoia.se com lógica de negócio — é um esqueleto de dashboard (LESS + jQuery + gulpfile) usado como ponto de partida de UI. Sem backend, sem build CI/CD, sem deploy próprio mapeado.",
+  "analyzedAt": "2026-07-18T19:04:33Z",
+  "gitCommitHash": "98bdf8395f03f37859dad5ebd0336bd7948cbf1f"
+ },
+ "nodes": [
+  {
+   "id": "file:js/sb-admin-2.js",
+   "type": "file",
+   "name": "sb-admin-2.js",
+   "filePath": "js/sb-admin-2.js",
+   "summary": "Único script custom do template: inicializa o plugin metisMenu no menu lateral, ajusta a altura mínima do #page-wrapper no load/resize da janela (responsivo <768px) e marca o item de menu ativo comparando a URL atual.",
+   "tags": ["ui", "jquery-plugin-init", "responsive"],
+   "complexity": "simple"
+  },
+  {
+   "id": "file:gulpfile.js",
+   "type": "file",
+   "name": "gulpfile.js",
+   "filePath": "gulpfile.js",
+   "summary": "Pipeline de build Gulp: compila less/sb-admin-2.less para dist/css, minifica CSS e JS, injeta banner de licença com dados do package.json, e copia bibliotecas de bower_components/ para vendor/ (task 'copy'). Task 'dev' sobe browserSync com watch de less/js/pages.",
+   "tags": ["build", "gulp-task", "asset-pipeline"],
+   "complexity": "moderate"
+  },
+  {
+   "id": "file:less/sb-admin-2.less",
+   "type": "file",
+   "name": "sb-admin-2.less",
+   "filePath": "less/sb-admin-2.less",
+   "summary": "Folha de estilos principal do template: overrides de wrapper/sidebar/navbar sobre o Bootstrap 3, importa variables.less e mixins.less. Compilada para dist/css/sb-admin-2.css pelo gulpfile.",
+   "tags": ["stylesheet", "theme"],
+   "complexity": "moderate"
+  },
+  {
+   "id": "file:less/variables.less",
+   "type": "file",
+   "name": "variables.less",
+   "filePath": "less/variables.less",
+   "summary": "Paleta de cores/cinzas e cores de marca (primary/success/info/warning/danger) reaproveitadas pelo sb-admin-2.less.",
+   "tags": ["stylesheet", "config"],
+   "complexity": "simple"
+  },
+  {
+   "id": "file:less/mixins.less",
+   "type": "file",
+   "name": "mixins.less",
+   "filePath": "less/mixins.less",
+   "summary": "Arquivo de mixins LESS reservado pelo template (sem mixins customizados definidos além do comentário de cabeçalho no snapshot atual).",
+   "tags": ["stylesheet"],
+   "complexity": "simple"
+  },
+  {
+   "id": "file:data/flot-data.js",
+   "type": "file",
+   "name": "flot-data.js",
+   "filePath": "data/flot-data.js",
+   "summary": "Dados de exemplo (mock) para os gráficos Flot demonstrados em pages/flot.html — série seno/cosseno gerada em loop, sem origem em API real.",
+   "tags": ["mock-data", "chart-demo"],
+   "complexity": "simple"
+  },
+  {
+   "id": "file:data/morris-data.js",
+   "type": "file",
+   "name": "morris-data.js",
+   "filePath": "data/morris-data.js",
+   "summary": "Dados de exemplo (mock) para os gráficos Morris.js demonstrados em pages/morris.html (Area/Donut/Bar/Line) — valores fixos de iPhone/iPad/iPod só para preencher a demo.",
+   "tags": ["mock-data", "chart-demo"],
+   "complexity": "simple"
+  },
+  {
+   "id": "document:index.html",
+   "type": "document",
+   "name": "index.html",
+   "filePath": "index.html",
+   "summary": "Redirect estático (meta refresh + JS) da raiz para pages/index.html — não é a home real do template.",
+   "tags": ["redirect"],
+   "complexity": "simple"
+  },
+  {
+   "id": "document:pages/index.html",
+   "type": "document",
+   "name": "pages/index.html",
+   "filePath": "pages/index.html",
+   "summary": "Dashboard-home do template: cards de métricas fictícias, painéis Bootstrap e navegação lateral com metisMenu.",
+   "tags": ["ui-page", "dashboard"],
+   "complexity": "simple"
+  },
+  {
+   "id": "document:pages/login.html",
+   "type": "document",
+   "name": "pages/login.html",
+   "filePath": "pages/login.html",
+   "summary": "Página estática de login/senha-esquecida — formulário sem submit real, sem backend de autenticação.",
+   "tags": ["ui-page", "auth-stub"],
+   "complexity": "simple"
+  },
+  {
+   "id": "document:pages/other-showcase",
+   "type": "document",
+   "name": "showcase pages (blank, buttons, forms, grid, icons, morris, flot, notifications, panels-wells, tables, typography)",
+   "filePath": "pages/",
+   "summary": "11 páginas HTML estáticas restantes do template, cada uma exibindo um conjunto de componentes Bootstrap/plugins (botões, formulários, grid, ícones Font Awesome, gráficos Flot/Morris, notificações, painéis, DataTables, tipografia). Todas compartilham o mesmo layout de sidebar/navbar e referenciam vendor/ + dist/ — nenhuma tem lógica própria.",
+   "tags": ["ui-page", "showcase"],
+   "complexity": "simple"
+  },
+  {
+   "id": "config:package.json",
+   "type": "config",
+   "name": "package.json",
+   "filePath": "package.json",
+   "summary": "Manifest npm (nome, versão 3.3.7+1, autor, scripts start/build/gulp/http-server) e devDependencies do pipeline Gulp (gulp-less, gulp-clean-css, gulp-uglify, browser-sync, http-server).",
+   "tags": ["package-manifest"],
+   "complexity": "simple"
+  },
+  {
+   "id": "config:bower.json",
+   "type": "config",
+   "name": "bower.json",
+   "filePath": "bower.json",
+   "summary": "Manifest Bower das dependências front-end vendoradas: bootstrap ~3.3.7, datatables, flot, font-awesome, holderjs, metisMenu, morrisjs, bootstrap-social, flot.tooltip. bower_components/ (fonte) não está versionado — só o resultado copiado em vendor/ pela task gulp 'copy'.",
+   "tags": ["package-manifest", "vendoring"],
+   "complexity": "simple"
+  },
+  {
+   "id": "document:README.md",
+   "type": "document",
+   "name": "README.md",
+   "filePath": "README.md",
+   "summary": "Descreve o template como projeto open source da Start Bootstrap (Blackrock Digital, MIT), instruções de uso do gulpfile (tasks 'gulp' e 'gulp dev') e do fluxo bower update + gulp copy para atualizar vendor/.",
+   "tags": ["readme"],
+   "complexity": "simple"
+  },
+  {
+   "id": "document:LICENSE",
+   "type": "document",
+   "name": "LICENSE",
+   "filePath": "LICENSE",
+   "summary": "Licença MIT, Copyright 2013-2017 Blackrock Digital LLC — cobre o template original; não há aviso de licença adicional da Apoia.se no fork.",
+   "tags": ["license"],
+   "complexity": "simple"
+  },
+  {
+   "id": "vendor:vendor-bundle",
+   "type": "config",
+   "name": "vendor/ (bibliotecas de terceiros compiladas)",
+   "filePath": "vendor/",
+   "summary": "Cópia congelada, gerada pela task gulp 'copy', das bibliotecas de terceiros declaradas em bower.json: Bootstrap 3.3.7 (css/js/fonts), bootstrap-social, DataTables 1.10.4 + plugins/responsive, Flot 0.8.3 + flot.tooltip, Font Awesome 4.6.3, jQuery, metisMenu 1.1.3, Morris.js 0.5.1, Raphael. Conteúdo de terceiros — não analisado arquivo a arquivo pelo grafo (ver CLAUDE.md).",
+   "tags": ["vendor", "third-party", "generated"],
+   "complexity": "simple"
+  },
+  {
+   "id": "vendor:dist-bundle",
+   "type": "config",
+   "name": "dist/ (build output)",
+   "filePath": "dist/",
+   "summary": "Saída compilada/minificada do gulpfile a partir de less/sb-admin-2.less e js/sb-admin-2.js (dist/css/*, dist/js/*) — artefato de build versionado, não fonte editável.",
+   "tags": ["build-output", "generated"],
+   "complexity": "simple"
+  }
+ ],
+ "edges": [
+  {"source": "file:gulpfile.js", "target": "file:less/sb-admin-2.less", "type": "builds", "direction": "forward", "weight": 0.9},
+  {"source": "file:gulpfile.js", "target": "file:js/sb-admin-2.js", "type": "builds", "direction": "forward", "weight": 0.9},
+  {"source": "file:gulpfile.js", "target": "vendor:vendor-bundle", "type": "populates", "direction": "forward", "weight": 0.8},
+  {"source": "file:gulpfile.js", "target": "vendor:dist-bundle", "type": "produces", "direction": "forward", "weight": 0.9},
+  {"source": "file:gulpfile.js", "target": "config:package.json", "type": "reads_config_from", "direction": "forward", "weight": 0.6},
+  {"source": "file:less/sb-admin-2.less", "target": "file:less/variables.less", "type": "imports", "direction": "forward", "weight": 0.9},
+  {"source": "file:less/sb-admin-2.less", "target": "file:less/mixins.less", "type": "imports", "direction": "forward", "weight": 0.9},
+  {"source": "document:pages/index.html", "target": "file:js/sb-admin-2.js", "type": "references", "direction": "forward", "weight": 0.7},
+  {"source": "document:pages/index.html", "target": "vendor:dist-bundle", "type": "references", "direction": "forward", "weight": 0.7},
+  {"source": "document:pages/index.html", "target": "vendor:vendor-bundle", "type": "references", "direction": "forward", "weight": 0.6},
+  {"source": "document:pages/login.html", "target": "vendor:vendor-bundle", "type": "references", "direction": "forward", "weight": 0.5},
+  {"source": "document:pages/other-showcase", "target": "vendor:vendor-bundle", "type": "references", "direction": "forward", "weight": 0.5},
+  {"source": "document:pages/other-showcase", "target": "vendor:dist-bundle", "type": "references", "direction": "forward", "weight": 0.5},
+  {"source": "document:index.html", "target": "document:pages/index.html", "type": "redirects_to", "direction": "forward", "weight": 0.9},
+  {"source": "file:data/flot-data.js", "target": "document:pages/other-showcase", "type": "used_by", "direction": "forward", "weight": 0.6},
+  {"source": "file:data/morris-data.js", "target": "document:pages/other-showcase", "type": "used_by", "direction": "forward", "weight": 0.6},
+  {"source": "config:bower.json", "target": "vendor:vendor-bundle", "type": "declares", "direction": "forward", "weight": 0.8},
+  {"source": "document:README.md", "target": "file:gulpfile.js", "type": "documents", "direction": "forward", "weight": 0.6}
+ ],
+ "layers": [
+  {
+   "id": "layer:custom-source",
+   "name": "Código custom do fork",
+   "description": "O que de fato foi escrito/editado neste template: um script jQuery (sb-admin-2.js), três arquivos LESS e dois arquivos de dados mock para os gráficos de demonstração.",
+   "nodeIds": ["file:js/sb-admin-2.js", "file:less/sb-admin-2.less", "file:less/variables.less", "file:less/mixins.less", "file:data/flot-data.js", "file:data/morris-data.js"]
+  },
+  {
+   "id": "layer:pages",
+   "name": "Páginas de showcase",
+   "description": "13 páginas HTML estáticas (index, login + 11 de componentes) que consomem o CSS/JS custom e as bibliotecas vendoradas.",
+   "nodeIds": ["document:index.html", "document:pages/index.html", "document:pages/login.html", "document:pages/other-showcase"]
+  },
+  {
+   "id": "layer:build",
+   "name": "Build e manifests",
+   "description": "gulpfile.js orquestra a compilação LESS→CSS, minificação e a cópia de bower_components para vendor/; package.json e bower.json declaram as dependências.",
+   "nodeIds": ["file:gulpfile.js", "config:package.json", "config:bower.json"]
+  },
+  {
+   "id": "layer:vendored",
+   "name": "Terceiros vendorados",
+   "description": "Bibliotecas de terceiros (Bootstrap, jQuery, DataTables, Flot, Font Awesome, metisMenu, Morris.js, Raphael) e o build output compilado — conteúdo genuíno do repositório, mas não código do projeto.",
+   "nodeIds": ["vendor:vendor-bundle", "vendor:dist-bundle"]
+  },
+  {
+   "id": "layer:documentation",
+   "name": "Documentação e licença",
+   "description": "README com instruções de uso do gulpfile e LICENSE MIT original do template Start Bootstrap.",
+   "nodeIds": ["document:README.md", "document:LICENSE"]
+  }
+ ],
+ "tour": [
+  {
+   "order": 1,
+   "title": "O que este repo é (e não é)",
+   "description": "README.md deixa claro: é o template open-source 'SB Admin 2' da Start Bootstrap (Blackrock Digital, MIT), clonado/forkado para a org apoiase. Não há indício de deploy, backend ou uso em produção mapeado neste snapshot — trate como material de referência de UI, não como serviço ativo.",
+   "nodeIds": ["document:README.md", "document:LICENSE"]
+  },
+  {
+   "order": 2,
+   "title": "Build: LESS/JS → dist, Bower → vendor",
+   "description": "gulpfile.js é o único ponto de orquestração: compila less/sb-admin-2.less (que importa variables.less e mixins.less) para dist/css, minifica JS de js/sb-admin-2.js para dist/js, e copia bower_components/ (não versionado) para vendor/ conforme bower.json declara.",
+   "nodeIds": ["file:gulpfile.js", "file:less/sb-admin-2.less", "config:bower.json"]
+  },
+  {
+   "order": 3,
+   "title": "O único script custom",
+   "description": "js/sb-admin-2.js inicializa o metisMenu no sidebar, recalcula a altura do #page-wrapper em load/resize (breakpoint mobile 768px) e marca o item de menu ativo pela URL — toda a 'lógica' de front-end do template cabe em ~35 linhas.",
+   "nodeIds": ["file:js/sb-admin-2.js"]
+  },
+  {
+   "order": 4,
+   "title": "Páginas de showcase e dados mock",
+   "description": "13 páginas HTML estáticas (dashboard, login + 11 de componentes) consomem vendor/ e dist/. Duas delas (flot.html, morris.html) usam dados 100% fictícios de data/flot-data.js e data/morris-data.js só para preencher os gráficos de demonstração.",
+   "nodeIds": ["document:pages/index.html", "document:pages/other-showcase", "file:data/flot-data.js", "file:data/morris-data.js"]
+  },
+  {
+   "order": 5,
+   "title": "O que fica de fora da análise profunda",
+   "description": "vendor/ e dist/ somam ~150 arquivos de terceiros/build output (Bootstrap, jQuery, DataTables, Flot, Font Awesome, metisMenu, Morris.js, Raphael + CSS/JS minificados). São conteúdo genuíno do repo, mas não código do projeto — representados aqui como dois nós agregados, não expandidos arquivo a arquivo (mesmo critério aplicado no grafo estrutural, ver graphify-out/GRAPH_REPORT.md).",
+   "nodeIds": ["vendor:vendor-bundle", "vendor:dist-bundle"]
+  }
+ ]
+}
